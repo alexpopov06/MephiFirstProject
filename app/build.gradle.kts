@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.tapp.mephifirstproject"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.tapp.mephifirstproject"
